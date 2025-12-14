@@ -1,0 +1,110 @@
+:root {
+  --primary-color: #2a6ad1;
+  --secondary-color: #f5f8ff;
+  --danger-color: #d9534f;
+  --success-color: #28a745;
+  --text-color: #333;
+  --border-radius: 10px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  background-color: var(--secondary-color);
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  color: var(--text-color);
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  margin-top: 2rem;
+}
+
+h2, h3 {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.card {
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #1e56ad;
+}
+
+.btn-success {
+  background-color: var(--success-color);
+  border: none;
+}
+.btn-danger {
+  background-color: var(--danger-color);
+  border: none;
+}
+
+.table {
+  background: #fff;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.table th {
+  background: var(--primary-color);
+  color: white;
+  text-align: center;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.alert {
+  border-radius: var(--border-radius);
+}
+
+input, textarea, select {
+  border-radius: 6px !important;
+  border: 1px solid #ccc !important;
+  box-shadow: none !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 4px rgba(42, 106, 209, 0.3) !important;
+}
+
+.navbar {
+  background-color: var(--primary-color);
+  padding: 1rem 2rem;
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+  box-shadow: var(--shadow);
+}
+.navbar a {
+  color: #fff !important;
+  text-decoration: none;
+  margin-right: 1rem;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
